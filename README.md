@@ -4,10 +4,7 @@ IS507 Final Project · Mengling Chu & IChen (Alisha) Lin
 
 **Research question:** How much do body part and play pattern improve a location-based expected-goals (xG) model, and are its probabilities trustworthy?
 
-- 📄 Final report: [`IS507_Final_Report.pdf`](IS507_Final_Report.pdf)
-- 📊 Final slides: [`IS507_Final_Slides.pdf`](IS507_Final_Slides.pdf)
-- 📝 Data and modelling decisions: [`data_log.md`](data_log.md)
-- Midterm version of the repository: git tag `midterm`
+📄 Final report: [`IS507_Final_Report.pdf`](IS507_Final_Report.pdf)
 
 ## Summary
 
@@ -75,7 +72,6 @@ Only the final model was evaluated on test; the baselines are shown as reference
 .
 ├── README.md
 ├── IS507_Final_Report.pdf           # final report (main text ≤ 5 pages)
-├── IS507_Final_Slides.pdf           # final presentation slides
 ├── data_log.md                      # every data and modelling decision, with evidence
 │
 ├── download_leagues.py              # 1. download StatsBomb events, build the shot table
